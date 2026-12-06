@@ -1,4 +1,4 @@
 source "https://rubygems.org"
 
-gem "cucumber", "~> 10.2.0"
-gem "cucumber-wire", "~> 8.0.0"
+gem "cucumber", "~> 12.0.1"
+gem "cucumber-wire", "~> 9.0.1"
