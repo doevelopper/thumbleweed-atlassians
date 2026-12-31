@@ -1,10 +1,11 @@
 module example.com/scaffold_test_1536
 
-go 1.24.1
+go 1.25.0
 
 toolchain go1.25.6
 
-require github.com/hay-kot/scaffold v0.10.3
+require github.com/hay-kot/scaffold v0.10.3 // indirect
+
 tool github.com/hay-kot/scaffold
 
 require (
@@ -76,10 +77,10 @@ require (
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
 	golang.org/x/crypto v0.39.0 // indirect
 	golang.org/x/net v0.41.0 // indirect
-	golang.org/x/sync v0.15.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.33.0 // indirect
 	golang.org/x/term v0.32.0 // indirect
-	golang.org/x/text v0.26.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
